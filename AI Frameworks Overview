@@ -1,11 +1,11 @@
 ## AI_Security_Frameworks_Overview.md
 
 1. NIST AI RMF Summary Table
-Function	Purpose
-Govern	Policies, accountability, documentation
-Map	Context, system purpose, risks
-Measure	Metrics, performance, bias, robustness
-Manage	Controls, mitigations, monitoring
+Function	           Purpose
+Govern	             Policies, accountability, documentation
+Map	                 Context, system purpose, risks
+Measure	             Metrics, performance, bias, robustness
+Manage	             Controls, mitigations, monitoring
 
 NIST AI RMF Diagram (ASCII)
 ┌──────────┐ ┌──────────┐ ┌───────────┐ ┌────────────┐
@@ -13,11 +13,11 @@ NIST AI RMF Diagram (ASCII)
 └──────────┘ └──────────┘ └───────────┘ └────────────┘
 
 ## 2. MITRE ATLAS Attack Categories
-Category	Description
-Reconnaissance	Model probing, prompt discovery
-Poisoning	Training manipulation, backdoors
-Evasion	Adversarial attacks
-Exfiltration	Model theft, dataset extraction
+Category	                     Description
+Reconnaissance	               Model probing, prompt discovery
+Poisoning	                     Training manipulation, backdoors
+Evasion	                       Adversarial attacks
+Exfiltration	                 Model theft, dataset extraction
 
 ## 3. OWASP Top 10 for LLMs
 Prompt Injection
@@ -35,11 +35,12 @@ Audits & continuous improvement
 
 ## AI_Security_Practices.md
 Model Security Best Practices
-Control	Description
-RBAC	Restrict model & data access
-Input Sanitization	Remove harmful tokens or payloads
-Output Filtering	Prevent unintended tool execution
-Data Security & Privacy FAQ
+| **Control**            | **Description**                                                                                                                    |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| **RBAC**               | Restrict model, data, prompts, and tool access based on user roles and least-privilege principles.                                 |
+| **Input Sanitization** | Validate and sanitize user inputs to remove harmful tokens, escape sequences, injection payloads, or prompt-manipulation attempts. |
+| **Output Filtering**   | Apply guardrails to model outputs to prevent unintended tool actions, sensitive data leakage, or unsafe command execution.         |
+
 
 Q: How do you protect training data?
 A: Hashing, lineage tracking, DP, secure ingestion.
@@ -53,12 +54,14 @@ Data --> Pipeline --> Model Registry --> Deployment --> Monitoring
 Validation  Scanning      SBOMs             Zero-Trust    Drift Detection
 
 ## AI_Risk_and_Threats.md
-Threat Matrix (Based on MITRE ATLAS + OWASP LLM)
-Threat	Impact	Mitigation
-Prompt Injection	System takeover	Prompt isolation, validation
-Model Evasion	Incorrect decisions	Adversarial training
-Data Poisoning	Corruption of model	Data filtering
-Model Theft	IP loss	Rate limiting, watermarking
+# Threat Matrix (Based on MITRE ATLAS + OWASP LLM)
+
+| Threat           | Impact               | Mitigation                       |
+|------------------|-----------------------|-----------------------------------|
+| Prompt Injection | System takeover       | Prompt isolation, validation      |
+| Model Evasion    | Incorrect decisions   | Adversarial training              |
+| Data Poisoning   | Corruption of model   | Data filtering                    |
+| Model Theft      | IP loss               | Rate limiting, watermarking       |
 
 ## AI Incident Response Workflow (ASCII)
 DETECT --> TRIAGE --> CONTAIN --> REMEDIATE --> REVIEW
@@ -93,8 +96,9 @@ Consistency with ISO 42001
 └─────────────────┘
 
 ## Governance Controls Table
-Area	Example Controls
-Documentation	Model cards, data sheets
-Access Control	Zero Trust, RBAC
-Monitoring	Drift detection, abuse logging
-Red Teaming	Jailbreak tests, adversarial probing
+| Area            | Example Controls                      |
+|-----------------|----------------------------------------|
+| Documentation   | Model cards, data sheets               |
+| Access Control  | Zero Trust, RBAC                       |
+| Monitoring      | Drift detection, abuse logging         |
+| Red Teaming     | Jailbreak tests, adversarial probing   |

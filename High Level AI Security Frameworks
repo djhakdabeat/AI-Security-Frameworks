@@ -1,0 +1,35 @@
+| Framework | Governance & Policies | Security Controls | Red Teaming / Testing | Regulatory Alignment | Technical Depth |
+|----------|------------------------|-------------------|------------------------|-----------------------|------------------|
+| **NIST AI RMF** | Strong – defines governance, documentation, roles | Medium – risk controls, continuous monitoring | Medium – focuses on risk assessment, not attack simulation | High – used in U.S. federal guidance | Medium – focuses on frameworks, not code-level defenses |
+| **ISO/IEC 42001** | Very strong – full AI management system (AIMS) | Medium – formal controls for data, validation, transparency | Low – not explicitly designed for red teaming | Very High – certifiable international standard | Low–Medium – compliance-focused |
+| **OWASP Top 10 for LLMs** | Low – governance not the focus | High – detailed mitigations per LLM risk | Medium – references attack examples per category | Medium – widely used in industry, not regulatory | High – concrete patterns devs can use |
+| **MITRE ATLAS** | Medium – maps threats to system behavior | Medium–High – taxonomy of attack methods | Very High – designed for adversarial testing and simulation | Medium – no regulatory requirement but industry-standard | Very High – deep technical mapping of AI/ML attacks |
+| **MITRE ML Security Framework** | Medium – defines model lifecycle protections | High – specific technical controls | High – supports evaluation of adversarial robustness | Medium | Very High – strong model-level defenses |
+| **OWASP ML Security Testing Guide (MLSTG)** | Low–Medium | High – actionable technical tests | Very High – full offensive + defensive testing playbook | Medium | Very High – detailed testing procedures |
+| **Google Secure AI Framework (SAIF)** | Very strong – organizational controls and pipelines | High – data governance, infra security, model hardening | Medium – includes testing but not red-team specific | Medium–High – aligns to global risk standards | Medium – infra and pipeline focused |
+| **Microsoft Responsible AI Standard** | Very strong – governance, safety, transparency | Medium – robust guidance but less technical than MITRE | Medium – includes red team requirements | High – used at scale in enterprise environments | Medium – higher-level patterns |
+| **EU AI Act** | Extremely strong legally mandated governance | Medium – requires risk management, logging, robustness | Medium – 3rd-party testing required for high-risk AI | Very High – binding regulation for EU | Low–Medium – regulation, not technical framework |
+| **OpenAI LLM Security Guidelines** | Medium – practical dev & architecture guardrails | Very High – input filters, output filters, sandboxing, retrieval safety | High – covers jailbreak testing & monitoring | Medium – industry-aligned | High – very actionable for engineers |
+
+
+## Quick View
+
+Best for Governance & Compliance
+ ISO/IEC 42001
+ NIST AI RMF
+ EU AI Act
+
+Microsoft Responsible AI Standard
+ Best for Technical Defenses
+ MITRE ATLAS
+ MITRE ML Security Framework
+
+OWASP MLSTG
+ OpenAI LLM Security Guidelines
+ Best for Developers Using LLMs
+ OWASP Top 10 for LLMs
+
+OpenAI LLM Security Guidelines
+ Best for Enterprise Cloud AI Pipelines
+ Google SAIF
+ Microsoft Responsible AI Standard
